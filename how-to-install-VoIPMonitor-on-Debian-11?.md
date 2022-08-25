@@ -39,7 +39,7 @@ vim /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
 innodb_flush_log_at_trx_commit = 2
 innodb_file_format = barracuda
-innodb_buffer_pool_size ​= 8GB
+innodb_buffer_pool_size = 8GB
 #starting from mariadb 10.6 is necesasry to disable read-only for compressed tables
 innodb_read_only_compressed=OFF
 ```
