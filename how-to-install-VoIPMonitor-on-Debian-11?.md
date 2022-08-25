@@ -1,4 +1,4 @@
-## Installing MariaDB 10.6 
+## Database installation and Configuration 
 ### Step 1: System Upgrade
 ```
 sudo apt update
