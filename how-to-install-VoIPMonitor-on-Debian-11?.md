@@ -53,6 +53,7 @@ mysqladmin create voipmonitor
 ## Install voipmonitor sensor
 ### Installing sensor - voipmonitor service
 ```
+apt-get install rrdtool
 mkdir /usr/src/voipmonitor
 cd /usr/src/voipmonitor
 wget --content-disposition http://www.voipmonitor.org/current-stable-sniffer-static-64bit.tar.gz -O x.tar.gz
