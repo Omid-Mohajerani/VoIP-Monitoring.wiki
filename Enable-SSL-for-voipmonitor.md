@@ -30,3 +30,27 @@ Verify the syntax of your configuration edits:
 ```
 sudo apache2ctl configtest
 ```
+## Step 3 - Enabling the Domain Configuration
+sudo a2ensite sample.com.conf 
+```
+sudo a2ensite voipmonitordemo.omid.blog
+```
+Disable the default Apache Configuration by running below mentioned command:
+```
+sudo a2dissite 000-default.conf 
+```
+```
+cp voipmonitordemo.omid.blog.conf ../sites-enabled/
+```
+New changes to Apache are made applicable by running below mentioned command:
+```
+sudo systemctl restart apache2 
+```
+## Step 4 — Obtaining an SSL Certificate
+The Apache plugin will take care of reconfiguring Apache and reloading the configuration whenever necessary. To use this plugin, run the following:
+
+sudo certbot --apache -d your_domain 
+
+```
+sudo certbot --apache -d voipmonitordemo.omid.blog
+```
