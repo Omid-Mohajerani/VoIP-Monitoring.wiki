@@ -18,7 +18,7 @@ MariaDB> ALTER USER root@localhost IDENTIFIED VIA mysql_native_password;
 MariaDB> SET PASSWORD = PASSWORD("");
 MariaDB> FLUSH PRIVILEGES;
 ```
-## MariaDB Configuration
+## 2 - MariaDB Configuration
 in /etc/mysql/mariadb.conf.d/50-server.cnf edit [mysqld] section and add options
 ```
 vim /etc/mysql/mariadb.conf.d/50-server.cnf
@@ -37,7 +37,7 @@ service mariadb restart
 ```
 mysqladmin create voipmonitor
 ```
-## 2 - VoIP Monitor Sensor Installation
+## 3 - VoIP Monitor Sensor Installation
 
 ```
 apt-get install rrdtool
@@ -50,7 +50,7 @@ cd voipmonitor-*
 ```
 set in /etc/voipmonitor.conf at least interface option it can be like interface=ens33
 
-## 3 - Install voipmonitor GUI
+## 4 - Install voipmonitor GUI
 ### Installation of packages needed by voipmonitor's GUI
 ```
 apt-get install php php-gd php-mysql php-cli libapache2-mod-php php7.4-mbstring php-zip tshark mtr librsvg2-bin gsfonts rrdtool libtiff-tools
@@ -72,7 +72,7 @@ wget "http://www.voipmonitor.org/download-gui?version=latest&major=5&phpver=74&f
 tar xzf w.tar.gz
 mv voipmonitor-gui*/* ./
 ```
-## 4 - Finalizing steps
+## 5 - Finalizing steps
 For working alerts / reports, system needs to run periodicaly script using scheduller
 ```
 echo " * * * * * root php /var/www/html/php/run.php cron" >> /etc/crontab
