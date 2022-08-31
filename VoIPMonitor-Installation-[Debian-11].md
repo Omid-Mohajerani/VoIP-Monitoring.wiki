@@ -1,28 +1,15 @@
-## Database installation and Configuration 
+## 1 - MariaDB installation 
 ### Step 1: System Upgrade
 ```
 sudo apt update
 sudo apt upgrade
 sudo reboot
 ```
-### Step 2: Install required packages
+### Step 2: MariaDB Installation
 ```
-sudo apt-get install curl software-properties-common dirmngr
+apt-get -y install mariadb-server mariadb-client
 ```
-### Step 3: Add MariaDB Signing Key and APT Repository
-
-```
-curl -LsS -O https://downloads.mariadb.com/MariaDB/mariadb_repo_setup
-sudo bash mariadb_repo_setup --os-type=debian  --os-version=buster --mariadb-server-version=10.6
-wget http://ftp.us.debian.org/debian/pool/main/r/readline5/libreadline5_5.2+dfsg-3+b13_amd64.deb
-sudo dpkg -i libreadline5_5.2+dfsg-3+b13_amd64.deb
-```
-### Step 4: Install MariaDB on Debian 11
-```
-sudo apt-get update
-sudo apt-get install mariadb-server mariadb-client
-```
-### Step 5: change auth method for root@localhost user from unix_socket to mysql_native_password type with no password
+### Step 3: change auth method for root@localhost user from unix_socket to mysql_native_password type with no password
 ```
 mysql
 ```
@@ -31,7 +18,7 @@ MariaDB> ALTER USER root@localhost IDENTIFIED VIA mysql_native_password;
 MariaDB> SET PASSWORD = PASSWORD("");
 MariaDB> FLUSH PRIVILEGES;
 ```
-### Step 6: Set mariadb's config
+## MariaDB Configuration
 in /etc/mysql/mariadb.conf.d/50-server.cnf edit [mysqld] section and add options
 ```
 vim /etc/mysql/mariadb.conf.d/50-server.cnf
@@ -43,15 +30,15 @@ innodb_buffer_pool_size = 8GB
 #starting from mariadb 10.6 is necesasry to disable read-only for compressed tables
 innodb_read_only_compressed=OFF
 ```
-### Step 7: Restart mariadb service
+### Restart mariadb service
 service mariadb restart
 
-### Step 8: create database needed for voipmonitor
+### Step 8: create the database needed for voipmonitor
 ```
 mysqladmin create voipmonitor
 ```
-## Install voipmonitor sensor
-### Installing sensor - voipmonitor service
+## 2 - VoIP Monitor Sensor Installation
+
 ```
 apt-get install rrdtool
 mkdir /usr/src/voipmonitor
@@ -63,7 +50,7 @@ cd voipmonitor-*
 ```
 set in /etc/voipmonitor.conf at least interface option it can be like interface=ens33
 
-## Install voipmonitor GUI
+## 3 - Install voipmonitor GUI
 ### Installation of packages needed by voipmonitor's GUI
 ```
 apt-get install php php-gd php-mysql php-cli libapache2-mod-php php7.4-mbstring php-zip tshark mtr librsvg2-bin gsfonts rrdtool libtiff-tools
@@ -85,7 +72,7 @@ wget "http://www.voipmonitor.org/download-gui?version=latest&major=5&phpver=74&f
 tar xzf w.tar.gz
 mv voipmonitor-gui*/* ./
 ```
-## Finalizing steps
+## 4 - Finalizing steps
 For working alerts / reports, system needs to run periodicaly script using scheduller
 ```
 echo " * * * * * root php /var/www/html/php/run.php cron" >> /etc/crontab
@@ -104,6 +91,7 @@ systemctl enable voipmonitor
 #edit /etc/voipmonitor.conf (at least mysql options and maxpoolsize option)
 /etc/init.d/voipmonitor start
 ```
+refer to http://youripaddress
 
 ***
 
