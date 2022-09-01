@@ -31,7 +31,10 @@ innodb_buffer_pool_size = 8GB
 innodb_read_only_compressed=OFF
 ```
 ### Restart mariadb service
+
+```
 service mariadb restart
+```
 
 ### Step 8: create the database needed for voipmonitor
 ```
@@ -73,11 +76,14 @@ tar xzf w.tar.gz
 mv voipmonitor-gui*/* ./
 ```
 ## 5 - Finalizing steps
-For working alerts / reports, system needs to run periodicaly script using scheduller
+For working alerts/reports, the system needs to run a periodically script using scheduler.
+
 ```
-echo " * * * * * root php /var/www/html/php/run.php cron" >> /etc/crontab
-kill -HUP `pgrep cron`
-mkdir /var/spool/voipmonitor/
+crontab -e
+```
+
+```
+* * * * * root php /var/www/html/php/run.php
 ```
 Set privileges for apache
 ```
