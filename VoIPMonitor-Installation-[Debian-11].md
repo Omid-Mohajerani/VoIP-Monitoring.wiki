@@ -99,6 +99,10 @@ systemctl enable voipmonitor
 ```
 refer to http://youripaddress
 
+To get the trial license you can use this link to support my channel:  
+
+https://www.voipmonitor.org/whmcs/affiliates.php
+
 ***
 
 Ref: http://www.voipmonitor.org/doc/Debian_11
