@@ -37,14 +37,16 @@ cd voipmonitor-*
 ```
 set in /etc/voipmonitor.conf at least interface option it can be like interface=ens33
 
+## 2 - Database Remote Access for VoIPMonitor Sensors
+Run on VoIP Monitor Server:
 ```
 CREATE USER  'fs'@'localhost' IDENTIFIED BY 'mypass';
 GRANT ALL ON *.* to 'fs'@'139.59.210.202' IDENTIFIED BY 'mypass' WITH GRANT OPTION;
 FLUSH PRIVILEGES;
 EXIT;
 ```
-test connection
+Test Database Connection from Senor 
 ```
-mysql  -u fs -h  159.89.4.250 -p
+mysql  -u fs -h  134.122.116.187 -p
 ```
-
+(replace 134.122.116.187 address with your VoIP Monitor Server IP Address) 
