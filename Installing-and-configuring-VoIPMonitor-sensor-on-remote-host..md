@@ -2,11 +2,12 @@ We have learned [What is VoIP Monitor](https://www.youtube.com/watch?v=klcd0Dmg9
 
 Before We go into the installation steps, I want to recap different modes of VoIP Monitor Sensor installations in our telephony network. 
 ![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_senors.png?raw=true)
+<img src="https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_senors.png?raw=true" width="600">
 
 In the first method, the sensor will be installed on the same box as our SIP PBX. 
 It's the simplest method but has its downside as the VoIPMonitor Sensor will use the same hardware resources such as the CPU. memory and network, that in high load situations may affect your PBX functionality. Also, we won't be able to install the sensor on the same box for example we have a CUCM or Avaya System.
 
-![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor01.png?raw=true | width=100 )
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor01.png?raw=true)
 
 In the second method, we can install the VoIP Monitor sensor in different Boxes and Connect a dedicated PBX network interface to the Sniffer Box. The Network interface should be in promiscuous mode so that sends a copy of the network packet to our sniffer box. 
 As you can imagine in this method we are using dedicated resources for our sniffer that is very useful to avoid any problem but the downside is that we need an additional network interface in our PBX.
