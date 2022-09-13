@@ -8,18 +8,18 @@ In the first method, the sensor will be installed on the same box as our SIP PBX
 It's the simplest method but has its downside as the VoIPMonitor Sensor will use the same hardware resources such as the CPU. memory and network, that in high load situations may affect your PBX functionality. Also, we won't be able to install the sensor on the same box for example we have a CUCM or Avaya System.
 
 
-<img src="https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor01.png?raw=true" width="600">
+<img src="https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor01.png?raw=true" width="400">
 
 In the second method, we can install the VoIP Monitor sensor in different Boxes and Connect a dedicated PBX network interface to the Sniffer Box. The Network interface should be in promiscuous mode so that sends a copy of the network packet to our sniffer box. 
 As you can imagine in this method we are using dedicated resources for our sniffer that is very useful to avoid any problem but the downside is that we need an additional network interface in our PBX.
 
-![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor02.png?raw=true)
+
 <img src="https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor02.png?raw=true" width="600">
 
 
 In the Third method, We install the VoIP Monitor Sensor on a dedicated box and we connect to a Managed switch that has the capability to enable promiscuous mode on its network interfaces. In this method, the VoIP Monitor Sensor box will have a copy of all traffic that is passing our PBX and can sniff and capture the required data and send it to our VoIP Monitor Server.
 
-![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor03.png?raw=true)
+
 <img src="https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor03.png?raw=true" width="600">
 
 Here We will use the First Method and we will install VoIP Monitor Sensor on the same box as our FreeSWITCH telephony system.
