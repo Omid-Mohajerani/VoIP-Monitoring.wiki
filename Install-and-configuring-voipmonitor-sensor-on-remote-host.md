@@ -3,6 +3,12 @@ We have learned [What is VoIP Monitor](https://www.youtube.com/watch?v=klcd0Dmg9
 Before We go into the installation steps, I want to recap different modes of VoIP Monitor Sensor installations in our telephony network. 
 ![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_senors.png?raw=true)
 
+In the first method, the sensor will be installed on the same box as our SIP PBX. 
+It's the simplest method but has its downside as the VoIPMonitor Sensor will use the same hardware resources such as the CPU. memory and network, that in high load situations may affect your PBX functionality. Also, we won't be able to install the sensor on the same box for example we have a CUCM or Avaya System.
+
+https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor01.png?raw=true
+
+
 
 ```
 CREATE USER  'fs'@'localhost' IDENTIFIED BY 'mypass';
