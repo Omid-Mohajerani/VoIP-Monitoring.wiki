@@ -75,3 +75,7 @@ Test Database Connection from Senor
 mysql  -u fs -h  134.122.116.187 -p
 ```
 (replace 134.122.116.187 address with your VoIP Monitor Server IP Address) 
+
+## 4 - VoIP Monitor Sensor configuration 
+
+
