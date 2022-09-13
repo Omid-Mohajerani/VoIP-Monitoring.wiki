@@ -24,6 +24,19 @@ In the Third method, We install the VoIP Monitor Sensor on a dedicated box and w
 
 Here We will use the First Method and we will install VoIP Monitor Sensor on the same box as our FreeSWITCH telephony system.
 
+## 1 - VoIP Monitor Sensor Installation
+
+```
+apt-get install rrdtool
+mkdir /usr/src/voipmonitor
+cd /usr/src/voipmonitor
+wget --content-disposition http://www.voipmonitor.org/current-stable-sniffer-static-64bit.tar.gz -O x.tar.gz
+tar xzf x.tar.gz
+cd voipmonitor-*
+./install-script.sh
+```
+set in /etc/voipmonitor.conf at least interface option it can be like interface=ens33
+
 ```
 CREATE USER  'fs'@'localhost' IDENTIFIED BY 'mypass';
 GRANT ALL ON *.* to 'fs'@'139.59.210.202' IDENTIFIED BY 'mypass' WITH GRANT OPTION;
