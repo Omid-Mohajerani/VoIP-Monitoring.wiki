@@ -70,11 +70,12 @@ GRANT ALL ON *.* to 'fs'@'139.59.210.202' IDENTIFIED BY 'mypass' WITH GRANT OPTI
 FLUSH PRIVILEGES;
 EXIT;
 ```
-Test Database Connection from Senor 
+Test Database Connection from Senor machine
 ```
+apt install mariadb-client
 mysql  -u fs -h  134.122.116.187 -p
 ```
-(replace 134.122.116.187 address with your VoIP Monitor Server IP Address) 
+(replace 134.122.116.187 address with your VoIP Monitor Server IP Address and fs with the database username if you used different one) 
 
 ## 4 - VoIP Monitor Sensor configuration 
 Chane Following Settings
