@@ -37,7 +37,32 @@ cd voipmonitor-*
 ```
 set in /etc/voipmonitor.conf at least interface option it can be like interface=ens33
 
-## 2 - Database Remote Access for VoIPMonitor Sensors
+## 2 - VoIPMonitor service Management 
+This is valid only for system that use systemd as manager for services. (After following this you will be able to use systemctl or service commands also in your OS with systemd)
+
+Create file /etc/systemd/system/voipmonitor.service
+```
+[Unit]
+Description=VOIPmonitor tool for VOIP monitoring
+After=syslog.target
+After=network.target
+After=mysql.service
+
+[Service]
+#Restart=always
+Type=forking
+ExecStart=/etc/init.d/voipmonitor start
+ExecStop=/etc/init.d/voipmonitor stop
+#Give a reasonable amount of time for the server to start up/shut down
+TimeoutStartSec=0
+TimeoutStopSec=180
+#Place temp files in a secure directory, not /tmp?
+PrivateTmp=false
+[Install]
+WantedBy=multi-user.target
+```
+
+## 3 - Database Remote Access for VoIPMonitor Sensors
 Run on VoIP Monitor Server:
 ```
 CREATE USER  'fs'@'localhost' IDENTIFIED BY 'mypass';
