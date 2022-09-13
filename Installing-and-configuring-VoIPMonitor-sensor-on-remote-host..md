@@ -78,4 +78,20 @@ mysql  -u fs -h  134.122.116.187 -p
 
 ## 4 - VoIP Monitor Sensor configuration 
 
+vim /etc/voipmonitor.conf
 
+```
+# mysql server can be IP or hostname. mysqlsocket is faster then mysqlhost
+mysqlhost = 159.89.4.250
+#mysqlsocket = /var/run/mysqld/mysqld.sock
+mysqlport = 3306
+mysqlusername = fs
+mysqlpassword = mymariadbpass
+```
+```
+managerip = 139.59.210.202
+managerport = 5029
+```
+```
+sipport = 5060,5070
+```
