@@ -8,7 +8,10 @@ It's the simplest method but has its downside as the VoIPMonitor Sensor will us
 
 ![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor01.png?raw=true)
 
+In the second method, we can install the VoIP Monitor sensor in different Boxes and Connect a dedicated PBX network interface to the Sniffer Box. The Network interface should be in promiscuous mode so that sends a copy of the network packet to our sniffer box. 
+As you can imagine in this method we are using dedicated resources for our sniffer that is very useful to avoid any problem but the downside is that we need an additional network interface in our PBX.
 
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor02.png?raw=true)
 
 ```
 CREATE USER  'fs'@'localhost' IDENTIFIED BY 'mypass';
