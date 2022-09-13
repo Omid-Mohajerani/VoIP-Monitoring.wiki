@@ -13,6 +13,13 @@ As you can imagine in this method we are using dedicated resources for our sniff
 
 ![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor02.png?raw=true)
 
+
+In the Third method, We install the VoIP Monitor Sensor on a dedicated box and we connect to a Managed switch that has the capability to enable promiscuous mode on its network interfaces. In this method, the VoIP Monitor Sensor box will have a copy of all traffic that is passing our PBX and can sniff and capture the required data and send it to our VoIP Monitor Server.
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/VoIPMonitor_Sensor03.png?raw=true)
+
+Here We will use the First Method and we will install VoIP Monitor Sensor on the same box as our FreeSWITCH telephony system.
+
 ```
 CREATE USER  'fs'@'localhost' IDENTIFIED BY 'mypass';
 GRANT ALL ON *.* to 'fs'@'139.59.210.202' IDENTIFIED BY 'mypass' WITH GRANT OPTION;
