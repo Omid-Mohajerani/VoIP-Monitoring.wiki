@@ -77,7 +77,7 @@ mysql  -u fs -h  134.122.116.187 -p
 (replace 134.122.116.187 address with your VoIP Monitor Server IP Address) 
 
 ## 4 - VoIP Monitor Sensor configuration 
-
+Chane Following Settings
 vim /etc/voipmonitor.conf
 
 ```
@@ -85,7 +85,7 @@ vim /etc/voipmonitor.conf
 mysqlhost = 159.89.4.250
 #mysqlsocket = /var/run/mysqld/mysqld.sock
 mysqlport = 3306
-mysqlusername = fs
+mysqlusername = myremotedbusername
 mysqlpassword = mymariadbpass
 ```
 ```
