@@ -66,7 +66,7 @@ WantedBy=multi-user.target
 Run on VoIP Monitor Server:
 ```
 CREATE USER  'fs'@'localhost' IDENTIFIED BY 'mypass';
-GRANT ALL ON *.* to 'fs'@'139.59.210.202' IDENTIFIED BY 'mypass' WITH GRANT OPTION;
+GRANT ALL ON *.* to 'fs'@'164.92.182.99' IDENTIFIED BY 'mypass' WITH GRANT OPTION;
 FLUSH PRIVILEGES;
 EXIT;
 ```
@@ -83,16 +83,13 @@ vim /etc/voipmonitor.conf
 
 ```
 # mysql server can be IP or hostname. mysqlsocket is faster then mysqlhost
-mysqlhost = 159.89.4.250
+mysqlhost = 134.122.116.187
 #mysqlsocket = /var/run/mysqld/mysqld.sock
 mysqlport = 3306
-mysqlusername = myremotedbusername
-mysqlpassword = mymariadbpass
+mysqlusername = fs
+mysqlpassword = mypass
 ```
-```
-managerip = 139.59.210.202
-managerport = 5029
-```
+
 ```
 sipport = 5060,5070
 ```
