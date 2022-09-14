@@ -105,3 +105,6 @@ mysqlpassword = mypass
 ```
 sipport = 5060,5070
 ```
+```
+id_sensor=2
+```
