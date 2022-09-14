@@ -64,6 +64,18 @@ WantedBy=multi-user.target
 
 ## 3 - Database Remote Access for VoIPMonitor Sensors
 Run on VoIP Monitor Server:
+
+edit   /etc/mysql/mariadb.conf.d/50-server.cnf to listen to all network interfaces:
+
+```
+vim /etc/mysql/mariadb.conf.d/50-server.cnf
+```
+change bind-address to 0.0.0.0
+
+```
+bind-address            = 0.0.0.0
+```
+
 ```
 CREATE USER  'fs'@'localhost' IDENTIFIED BY 'mypass';
 GRANT ALL ON *.* to 'fs'@'164.92.182.99' IDENTIFIED BY 'mypass' WITH GRANT OPTION;
