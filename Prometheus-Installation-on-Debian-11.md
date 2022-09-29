@@ -86,3 +86,21 @@ sudo systemctl daemon-reload
 
 sudo systemctl enable --now prometheus
 ```
+Check the status of service:
+```
+systemctl status prometheus
+```
+## 7. Access web interface
+
+Point to http://server-ip-address:9090
+
+Note: Replace, server-ip-addresswith the actual Ip-address of your Server. Also, make sure the 9090 is open in the firewall:
+
+```
+sudo ufw allow 9090
+```
+
+
+***
+
+Source: https://www.how2shout.com/linux/how-to-install-prometheus-in-debian-11-or-ubuntu-20-04/
