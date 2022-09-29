@@ -13,9 +13,9 @@
 
 ***
 
-[Learn VOIPMONITOR - Part 4 - VoIP Monitor Sensor Installation and Configuration](https://github.com/Omid-Mohajerani/VoIP-Monitoring/wiki/Installing-and-configuring-VoIPMonitor-Sensor-(Sniffer))
+[Prometheus Installation on Debian 11](https://github.com/Omid-Mohajerani/VoIP-Monitoring/wiki/Prometheus-Installation-on-Debian-11)
 [![Prometheus Installation on Debian 11](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Prometheus_Installation_On_Debian11.png?raw=true)](https://github.com/Omid-Mohajerani/VoIP-Monitoring/wiki/Prometheus-Installation-on-Debian-11)
 
-[Prometheus Installation on Debian 11]()
+
 
 
