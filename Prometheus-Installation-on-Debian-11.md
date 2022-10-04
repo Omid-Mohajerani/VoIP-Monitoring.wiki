@@ -34,7 +34,7 @@ tar -xvf prometheus-2.37.1.linux-amd64.tar.gz
 Move the extracted files to the directory we have created:
 
 ```
-sudo mv prometheus-2.37.1.linux-amd64/ /etc/prometheus
+sudo mv prometheus-2.37.1.linux-amd64 /etc/prometheus
 ```
 Now give directories permission to the created Prometheus user:
 ```
