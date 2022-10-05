@@ -1,3 +1,5 @@
+Link to related youtube Video on my channel : https://www.youtube.com/watch?v=UmhhDwknsjc
+
 ## 1. Add a new system user
 
 add a group called Prometheus:
