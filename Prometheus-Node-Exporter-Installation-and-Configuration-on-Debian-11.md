@@ -46,11 +46,11 @@ Check Status:
 ```
 systemctl status node_exporter
 ```
-7. Open port 9100 in the firewall
+## 7. Open port 9100 in the firewall
 ```
 sudo ufw allow 9100
 ```
-8. Add Target machine Ip-address in the prometheus.yml Server
+## 8. Add Target machine Ip-address in the prometheus.yml Server
 Now, again access your Debian which is running the Prometheus server command line and edit its YML file.
 ```
 sudo nano /etc/prometheus/prometheus.yml
@@ -62,11 +62,11 @@ And the end of the file add
    static_configs:
      - targets: ['192.168.1.37:9100']
 ```
-9. Check Prometheus YMKL is valid or not
+## 9. Check Prometheus YMKL is valid or not
 ```
 promtool check config /etc/prometheus/prometheus.yml
 ```
-10. Restart Prometheus Server
+## 10. Restart Prometheus Server
 ```
 sudo systemctl restart prometheus
 ```
@@ -74,6 +74,10 @@ check the service status:
 ```
 systemctl status prometheus
 ```
-11. Monitor target machine in Prometheus web UI
+## 11. Monitor the target machine in Prometheus web UI
 Go to the web interface, for that again open the browser and point it to http:server-ip-adderess:9090/targets
 
+
+***
+
+Source: https://www.how2shout.com/linux/how-to-install-prometheus-in-debian-11-or-ubuntu-20-04/
