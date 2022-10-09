@@ -55,12 +55,11 @@ Now, again access your Debian which is running the Prometheus server command lin
 ```
 sudo nano /etc/prometheus/prometheus.yml
 ```
-And the end of the file add 
+And Edit the job "prometheus"
 ```
 - job_name: 'node_exporter_metrics'
-   scrape_interval: 5s
-   static_configs:
-     - targets: ['192.168.1.37:9100']
+     static_configs:
+      - targets: ["192.168.0.1:9090"]
 ```
 ## 9. Check Prometheus YMKL is valid or not
 ```
