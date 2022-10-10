@@ -1,3 +1,5 @@
+Link to related youtube Video on my channel: https://www.youtube.com/watch?v=qNqaeTymTEE
+
 ## 1. Download Node Exporter
 ```
 curl -s https://api.github.com/repos/prometheus/node_exporter/releases/latest| grep browser_download_url|grep linux-amd64|cut -d '"' -f 4|wget -qi -
