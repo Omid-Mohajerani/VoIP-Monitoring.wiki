@@ -37,3 +37,20 @@ start zabbix-agent service
 ```console
 systemctl start zabbix-agent
 ```
+Verify if the zabbix-agent service is running
+```console
+[root@freepbx ~]# systemctl status zabbix-agent
+● zabbix-agent.service - Zabbix Agent
+   Loaded: loaded (/usr/lib/systemd/system/zabbix-agent.service; enabled; vendor preset: disabled)
+   Active: active (running) since Fri 2023-07-28 06:39:52 UTC; 5s ago
+  Process: 4770 ExecStop=/bin/kill -SIGTERM $MAINPID (code=exited, status=0/SUCCESS)
+  Process: 4772 ExecStart=/usr/sbin/zabbix_agentd -c $CONFFILE (code=exited, status=0/SUCCESS)
+ Main PID: 4774 (zabbix_agentd)
+   CGroup: /system.slice/zabbix-agent.service
+           ├─4774 /usr/sbin/zabbix_agentd -c /etc/zabbix/zabbix_agentd.conf
+           ├─4775 /usr/sbin/zabbix_agentd: collector [idle 1 sec]
+           ├─4776 /usr/sbin/zabbix_agentd: listener #1 [waiting for connectio...
+           ├─4777 /usr/sbin/zabbix_agentd: listener #2 [waiting for connectio...
+           ├─4778 /usr/sbin/zabbix_agentd: listener #3 [waiting for connectio...
+           └─4779 /usr/sbin/zabbix_agentd: active checks #1 [idle 1 sec]
+```
