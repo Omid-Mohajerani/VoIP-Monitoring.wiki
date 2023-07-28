@@ -30,10 +30,10 @@ hostname=FreePBX-SERVER-01
 ```
 ### 4 - Enabling and starting Service
 enable zabbix-agent service
-```
+```console
 systemctl enable zabbix-agent
 ```
 start zabbix-agent service
-```
+```console
 systemctl start zabbix-agent
 ```
