@@ -23,3 +23,7 @@ Server=164.92.168.242
 ```
 ServerActive=164.92.168.242 
 ```
+### Change hostname to the hostname of your Linux system. The default is "Zabbix server" that you need to change it
+```
+hostname=FreePBX-SERVER-01
+```
