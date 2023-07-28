@@ -18,3 +18,26 @@ Create a new user, Choose a secure password, and replace 127.0.0.1 with your Zab
 
 ## 3 - Adding FreePBX host in Zabbix
 
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX004.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX005.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX006.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX007.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX008.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX009.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX010.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX011.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX012.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX013.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX014.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX015.png?raw=true)
