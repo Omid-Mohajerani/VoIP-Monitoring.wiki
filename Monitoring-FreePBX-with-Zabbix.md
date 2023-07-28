@@ -14,4 +14,6 @@ Select Settings - Asterisk Manager Users
 
 Create a new user, Choose a secure password, and replace 127.0.0.1 with your Zabbix Server IP Address in the Permit field.
 
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX003.png?raw=true)
+
 
