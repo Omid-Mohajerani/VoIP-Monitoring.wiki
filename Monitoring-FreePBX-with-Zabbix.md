@@ -8,4 +8,10 @@ Zabbix uses Asterisk Manager Interface or AMI to read the information from the a
 
 Select Settings - Asterisk Manager Users
 
-Create a new user, Choose a secure password, and replace 127.0.0.1 with your Zabbix Server IP Address in Permit field.
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX001.png?raw=true)
+
+![](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/screenshots/Zabbix-FreePBX002.png?raw=true)
+
+Create a new user, Choose a secure password, and replace 127.0.0.1 with your Zabbix Server IP Address in the Permit field.
+
+
