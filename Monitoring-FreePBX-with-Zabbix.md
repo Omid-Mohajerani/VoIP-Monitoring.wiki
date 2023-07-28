@@ -1,5 +1,11 @@
-### Install Zabbix Agent
+## 1 - Installing Zabbix Agent
 In order to monitor general FreePBX system performance such as CPU, Load, Disk usage, etc we will use zabbix-agent. Here you will find how to install Zabbix-agent on CENTOS 7 which is the default FreePBX Distro as of today 28th July 2023.
 
 [Zabbix Agent on CENTOS 7](https://github.com/Omid-Mohajerani/VoIP-Monitoring/wiki/Zabbix-Agent-on-CENTOS-7)
 
+## 2 - Creating AMI User
+Zabbix uses Asterisk Manager Interface or AMI to read the information from the asterisk. In order to create an AMI user in FreePBX
+
+Select Settings - Asterisk Manager Users
+
+Create a new user, Choose a secure password, and replace 127.0.0.1 with your Zabbix Server IP Address in Permit field.
