@@ -52,7 +52,7 @@ zcat /usr/share/zabbix-sql-scripts/mysql/server.sql.gz | mysql --default-charact
 mysql -uroot -p
 ```
 ```
-#### set global log_bin_trust_function_creators = 0;
+set global log_bin_trust_function_creators = 0;
 quit;
 ```
 #### Configure the database for the Zabbix server:
