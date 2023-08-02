@@ -141,5 +141,10 @@ root@Asterisk:~# systemctl status zabbix-agent
 ## Step 3 - Asterisk Configuration
 
 ### AMI Configuration
+AMI stands for Asterisk Manager Interface and we will use it here to Monitor our Asterisk Instance. In order to enable and create an AMI user edit /etc/asterisk/manager.conf and add the following entries. Feel Free to change the password if you do not want your server to get F:):):)
+
+```console
+vim /etc/asterisk/manager.conf
+``` 
 
  
