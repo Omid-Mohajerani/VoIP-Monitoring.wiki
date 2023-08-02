@@ -79,4 +79,12 @@ Zabbix default web password: zabbix
 
 ***
 
-## Step 2 - Zabbix Agent installation on Asterisk server
+## Step 2 - Zabbix Agent installation 
+
+For Monitoring usual metrics such as hard disk usage, CPU usage, etc we will use Zabbix Agent. I'm using Debian 12 for my asterisk server so here is how to:
+
+```
+
+```
+
+ 
