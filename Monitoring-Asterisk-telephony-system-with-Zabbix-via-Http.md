@@ -179,7 +179,7 @@ zabbix
 1 manager user configured.
 root@Asterisk:/var/log/zabbix#
 ```
-## Step 4 - Enable Asterisk HTTP Server
+### Enable Asterisk HTTP Server
 ```console
 vim /etc/asterisk/http.conf
 ```
@@ -193,13 +193,13 @@ and reload your asterisk
 ```console
 asterisk -rx "reload"
 ```
-## Step 5 - IPTABLES
+## Step 4 - IPTABLES
 Allow traffic from your Zabbix Server: 
 
 ```console
 iptables -I INPUT -s 164.92.175.156 -j ACCEPT
 ```
-## Step 6 - Adding Host in Zabbix
+## Step 5 - Adding Host in Zabbix
 
 Its a lot of steps to explain here :) please check my video here:
 
