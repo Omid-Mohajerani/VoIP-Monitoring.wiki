@@ -1,6 +1,11 @@
 ##  Zabbix monitoring software installation 
 I'm using Debian 12 for my ZABBIX Server and Im using [Digital Ocean Cloud Platform Provider](https://m.do.co/c/fbdbc4af4eaf). 
+### Set system locale
 
+```console
+dpkg-reconfigure locales
+```
+Im choosing "en_US.UTF-8" as my locale.
 ### Database Installation:
 You need to install the MariaDB database before you want to start installing ZABBIX monitoring software. Its good idea to update your OS before installation as well:
 
