@@ -137,4 +137,9 @@ root@Asterisk:~# systemctl status zabbix-agent
              └─1510 "/usr/sbin/zabbix_agentd: active checks #1 [idle 1 sec]"
 ```
 
+***
+## Step 3 - Asterisk Configuration
+
+### AMI Configuration
+
  
