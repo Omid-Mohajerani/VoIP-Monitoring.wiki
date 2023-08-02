@@ -166,6 +166,21 @@ username
 --------
 zabbix
 -------------------
-1 manager users configured.
+1 manager user configured.
 root@Asterisk:/var/log/zabbix#
 ```
+### Step 4 - Enable Asterisk HTTP Server
+```console
+vim /etc/asterisk/http.conf
+```
+And Change the following configurations. bindaddr = your asterisk server ip address
+```
+enabled=yes
+bindaddr=164.92.175.156
+bindport=8088
+```
+and reload your asterisk
+```console
+asterisk -rx "reload"
+```
+### Step 5 - IPTABLES
