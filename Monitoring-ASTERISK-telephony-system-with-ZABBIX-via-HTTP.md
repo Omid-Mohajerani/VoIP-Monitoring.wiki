@@ -45,3 +45,13 @@ Import ZABBIX DB schema
 ```console
 zcat /usr/share/zabbix-sql-scripts/mysql/server.sql.gz | mysql --default-character-set=utf8mb4 -uzabbix -p zabbix
 ```
+Disable log_bin_trust_function_creators option after importing database schema.
+
+```console
+mysql -uroot -p
+```
+```
+set global log_bin_trust_function_creators = 0;
+quit;
+```
+
