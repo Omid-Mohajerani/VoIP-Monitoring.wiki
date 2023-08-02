@@ -146,6 +146,16 @@ AMI stands for Asterisk Manager Interface and we will use it here to Monitor our
 ```console
 vim /etc/asterisk/manager.conf
 ``` 
+Change the following configurations:
+```
+[general]
+enabled = yes
+webenabled = yes
+
+port = 5038
+bindaddr = 0.0.0.0
+```
+and add AMI user definition at the end of the file:
 ```
 [zabbix]
 secret = bJuhBy7F
