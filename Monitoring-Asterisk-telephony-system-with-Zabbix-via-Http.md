@@ -120,7 +120,21 @@ systemctl start zabbix-agent
 ```
 Verify if the zabbix-agent service is running
 ```console
-
+root@Asterisk:~# systemctl status zabbix-agent
+● zabbix-agent.service - Zabbix Agent
+     Loaded: loaded (/lib/systemd/system/zabbix-agent.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2023-08-02 17:02:42 UTC; 7min ago
+   Main PID: 1505 (zabbix_agentd)
+      Tasks: 6 (limit: 1107)
+     Memory: 6.1M
+        CPU: 100ms
+     CGroup: /system.slice/zabbix-agent.service
+             ├─1505 /usr/sbin/zabbix_agentd -c /etc/zabbix/zabbix_agentd.conf
+             ├─1506 "/usr/sbin/zabbix_agentd: collector [idle 1 sec]"
+             ├─1507 "/usr/sbin/zabbix_agentd: listener #1 [waiting for connection]"
+             ├─1508 "/usr/sbin/zabbix_agentd: listener #2 [waiting for connection]"
+             ├─1509 "/usr/sbin/zabbix_agentd: listener #3 [waiting for connection]"
+             └─1510 "/usr/sbin/zabbix_agentd: active checks #1 [idle 1 sec]"
 ```
 
  
