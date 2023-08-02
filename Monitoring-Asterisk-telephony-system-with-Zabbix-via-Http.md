@@ -1,4 +1,4 @@
-##  Zabbix monitoring software installation 
+##  1 - Zabbix monitoring software installation 
 I'm using Debian 12 for my ZABBIX Server and Im using [Digital Ocean Cloud Platform Provider](https://m.do.co/c/fbdbc4af4eaf). 
 ### Set system locale
 
