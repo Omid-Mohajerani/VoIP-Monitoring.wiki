@@ -1,4 +1,4 @@
-##  1 - Zabbix monitoring software installation 
+##  Step 1 - Zabbix monitoring software installation 
 I'm using Debian 12 for my ZABBIX Server and Im using [Digital Ocean Cloud Platform Provider](https://m.do.co/c/fbdbc4af4eaf). 
 ### Set system locale
 
@@ -79,4 +79,4 @@ Zabbix default web password: zabbix
 
 ***
 
-## 2 - Zabbix Agent installation on Asterisk server
+## Step 2 - Zabbix Agent installation on Asterisk server
