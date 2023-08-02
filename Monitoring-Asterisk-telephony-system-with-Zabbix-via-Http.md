@@ -63,8 +63,9 @@ vim /etc/zabbix/zabbix_server.conf
 DBPassword=password
 ```
 #### Start Zabbix server and agent processes
+```console
 systemctl restart zabbix-server zabbix-agent apache2
 systemctl enable zabbix-server zabbix-agent apache2
-
+```
 #### Open Zabbix UI web page
 The default URL for Zabbix UI when using Apache web server is http://host/zabbix
