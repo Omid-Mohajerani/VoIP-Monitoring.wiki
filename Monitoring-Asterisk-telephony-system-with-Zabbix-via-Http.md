@@ -1,4 +1,4 @@
-##  ZABBIX monitoring software installation 
+##  Zabbix monitoring software installation 
 I'm using Debian 12 for my ZABBIX Server and Im using [Digital Ocean Cloud Platform Provider](https://m.do.co/c/fbdbc4af4eaf). 
 
 ### Database Installation:
@@ -17,21 +17,21 @@ sudo mariadb-secure-installation
 
 
 
-### ZABBIX installation 
+### Zabbix installation 
 
 Here you can find the official installation guide:
 
 [ZABBIX server installation  on DEBIAN 12](https://www.zabbix.com/download?zabbix=6.4&os_distribution=debian&os_version=12&components=server_frontend_agent&db=mysql&ws=apache)
 
 I just copied here the same instruction for my own usage. Always use the above link to have the latest changes:
-
+####  Install the Zabbix repo and package
 ```console
 wget https://repo.zabbix.com/zabbix/6.4/debian/pool/main/z/zabbix-release/zabbix-release_6.4-1+debian12_all.deb
 dpkg -i zabbix-release_6.4-1+debian12_all.deb
 apt update -y 
 apt install zabbix-server-mysql zabbix-frontend-php zabbix-apache-conf zabbix-sql-scripts zabbix-agent -y 
 ```
-Database creation for ZABBIX
+#### Database creation for ZABBIX
 ```console
 mysql -uroot -p
 ```
@@ -42,17 +42,29 @@ grant all privileges on zabbix.* to zabbix@localhost;
 set global log_bin_trust_function_creators = 1;
 quit;
 ```
-Import ZABBIX DB schema
+#### Import ZABBIX DB schema
 ```console
 zcat /usr/share/zabbix-sql-scripts/mysql/server.sql.gz | mysql --default-character-set=utf8mb4 -uzabbix -p zabbix
 ```
-Disable log_bin_trust_function_creators option after importing database schema.
+#### Disable log_bin_trust_function_creators option after importing database schema.
 
 ```console
 mysql -uroot -p
 ```
 ```
-set global log_bin_trust_function_creators = 0;
+#### set global log_bin_trust_function_creators = 0;
 quit;
 ```
+#### Configure the database for the Zabbix server:
+```console
+vim /etc/zabbix/zabbix_server.conf
+```
+```
+DBPassword=password
+```
+#### Start Zabbix server and agent processes
+systemctl restart zabbix-server zabbix-agent apache2
+systemctl enable zabbix-server zabbix-agent apache2
 
+#### Open Zabbix UI web page
+The default URL for Zabbix UI when using Apache web server is http://host/zabbix
