@@ -83,10 +83,10 @@ Zabbix default web password: zabbix
 
 For Monitoring usual metrics such as hard disk usage, CPU usage, etc we will use Zabbix Agent. I'm using Debian 12 for my asterisk server so here is how to:
 
-```
+```console
 wget https://repo.zabbix.com/zabbix/6.4/debian/pool/main/z/zabbix-release/zabbix-release_6.4-1+debian12_all.deb
 dpkg -i zabbix-release_6.4-1+debian12_all.deb
-apt update -y 
+apt update -y
 apt install zabbix-agent -y
 ```
 
