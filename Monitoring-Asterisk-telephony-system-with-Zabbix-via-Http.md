@@ -194,3 +194,12 @@ and reload your asterisk
 asterisk -rx "reload"
 ```
 ### Step 5 - IPTABLES
+Allow traffic from your Zabbix Server: 
+
+```console
+iptables -I INPUT -s 164.92.175.156 -j ACCEPT
+```
+### Step 6 - Adding Host in Zabbix
+
+Its a lot of steps to explain here :) please check my video here:
+
