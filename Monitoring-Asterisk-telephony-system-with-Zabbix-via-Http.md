@@ -146,5 +146,16 @@ AMI stands for Asterisk Manager Interface and we will use it here to Monitor our
 ```console
 vim /etc/asterisk/manager.conf
 ``` 
-
+```
+[zabbix]
+secret = bJuhBy7F
+deny=0.0.0.0/0.0.0.0
+permit=167.172.168.221/255.255.255.0
+read = system,call,log,verbose,agent,user,config,dtmf,reporting,cdr,dialplan
+write = system,call,agent,user,config,command,reporting,originate,message
+```
+And reload the manager
+```console
+asterisk -rx "manager reload"
+```
  
