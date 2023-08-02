@@ -14,6 +14,11 @@ And secure your MariaDB installation
 ```console
 sudo mariadb-secure-installation
 ```
+Import ZABBIX DB schema
+```
+zcat /usr/share/zabbix-sql-scripts/mysql/server.sql.gz | mysql --default-character-set=utf8mb4 -uzabbix -p zabbix
+```
+
 
 ### ZABBIX installation 
 
