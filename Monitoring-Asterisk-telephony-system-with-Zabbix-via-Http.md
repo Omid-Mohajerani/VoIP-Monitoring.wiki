@@ -69,3 +69,5 @@ systemctl enable zabbix-server zabbix-agent apache2
 ```
 #### Open Zabbix UI web page
 The default URL for Zabbix UI when using Apache web server is http://host/zabbix
+Zabbix default web username: Admin ( capital A)
+Zabbix default web password: zabbix
