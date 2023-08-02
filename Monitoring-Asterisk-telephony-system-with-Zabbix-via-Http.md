@@ -158,4 +158,14 @@ And reload the manager
 ```console
 asterisk -rx "manager reload"
 ```
- 
+To verify if your AMI user created successfully you can use "manager show users" asterisk command:
+```console
+root@Asterisk:/var/log/zabbix# asterisk -rx "manager show users"
+
+username
+--------
+zabbix
+-------------------
+1 manager users configured.
+root@Asterisk:/var/log/zabbix#
+```
