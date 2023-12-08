@@ -1,4 +1,16 @@
-## Step1: Install the Agent 
+## Step 1: Install the Agent 
 ```shell
 zypper install zabbix-agent
+```
+
+## Step 2: Specify the Server 
+edit /etc/zabbix/zabbix-agentd.conf with any file editor
+```shell
+vim /etc/zabbix/zabbix-agentd.conf
+```
+Point the Server and Active Server to the Monitoring Server
+
+```shell
+Server=135.181.97.24
+ServerActive=135.181.97.24
 ```
