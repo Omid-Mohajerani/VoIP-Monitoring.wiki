@@ -14,3 +14,10 @@ Point the Server and Active Server to the Monitoring Server
 Server=135.181.97.24
 ServerActive=135.181.97.24
 ```
+[Sample zabbix-agentd.conf file ](https://github.com/Omid-Mohajerani/VoIP-Monitoring/blob/main/Files/Zabbix-Agent/zabbix-agentd.conf)
+
+## Step 3: enable and start the service 
+```shell
+systemctl start zabbix-agentd.service
+systemctl enable zabbix-agentd.service
+```
