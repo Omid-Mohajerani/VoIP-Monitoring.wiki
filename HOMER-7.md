@@ -10,7 +10,7 @@ apt install -y docker-compose
 systemctl enable docker
 systemctl start docker
 ```
-### Homer8 Docker Install:
+### Homer7 Docker Install:
 ```
 cd /usr/src/
 git clone https://github.com/sipcapture/homer7-docker
