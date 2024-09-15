@@ -2,12 +2,15 @@ Disclaimer: This is my version of the SIPcapture Homer 7 documentation. I'm usin
 
 ## Installation on Debian 12
 
+### Install docker and docker-compose 
+
 ```
 apt install -y docker.io
 apt install -y docker-compose
 systemctl enable docker
 systemctl start docker
 ```
+### Homer8 Docker Install:
 ```
 cd /usr/src/
 git clone https://github.com/sipcapture/homer7-docker
