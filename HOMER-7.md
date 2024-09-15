@@ -35,3 +35,11 @@ a9c1887d98a2   prom/node-exporter:latest   "/bin/node_exporter …"   9 seconds 
 11aae89a679b   grafana/loki                "/usr/bin/loki -conf…"   9 seconds ago   Up 8 seconds             0.0.0.0:3100->3100/tcp, :::3100->3100/tcp                                                                                      loki
 1bf7046519e9   prom/prometheus:latest      "/bin/prometheus --c…"   9 seconds ago   Up 9 seconds             9090/tcp                                                                                                                       prometheus
 ```
+
+### Access 
+
+Homer:9080 (admin/sipcapture)
+Grafana:9030 (admin/admin)
+Prometheus:9090 (admin/admin)
+Loki:3100 (admin/admin)
+Alertmanager:9093 (admin/admin
