@@ -1,8 +1,8 @@
 Disclaimer: This is my version of the SIPcapture Homer 7 documentation. I'm using Debian 12 for this setup. For the official instructions and the latest updates, make sure to check out the official Homer 7 guide at https://github.com/sipcapture/homer.
 
-## Installation on Debian 12 
+## Installation
 
-We’ll be using the Docker installation. Don’t worry if you’ve never worked with Docker before—just follow along, and you’ll be fine!
+We’ll be using the Docker installation on Debian 12. Don’t worry if you’ve never worked with Docker before—just follow along, and you’ll be fine!
 
 ### Install docker and docker-compose 
 
