@@ -39,11 +39,11 @@ a9c1887d98a2   prom/node-exporter:latest   "/bin/node_exporter …"   9 seconds 
 ### Access 
 
 ```
-Homer:9080 (admin/sipcapture)
-Grafana:9030 (admin/admin)
-Prometheus:9090 (admin/admin)
-Loki:3100 (admin/admin)
-Alertmanager:9093 (admin/admin
+* Homer:9080 (admin/sipcapture)
+* Grafana:9030 (admin/admin)
+* Prometheus:9090 (admin/admin)
+* Loki:3100 (admin/admin)
+* Alertmanager:9093 (admin/admin
 ```
 
 For example, to access the Homer web panel, if your server's IP address is 192.168.0.1, simply go to http://192.168.0.1:9080/ in your browser. You can log in using the default credentials:
