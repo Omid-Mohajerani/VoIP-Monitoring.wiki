@@ -28,3 +28,12 @@ Hostname=devdialer01
 systemctl start zabbix-agentd.service
 systemctl enable zabbix-agentd.service
 ```
+
+
+in New VICIBOX
+
+```
+systemctl enable zabbix_agentd.service
+systemctl start zabbix_agentd.service
+systemctl status zabbix_agentd.service
+```
